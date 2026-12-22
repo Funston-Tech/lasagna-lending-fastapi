@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.venv/
+__pycache__/
+*.pyc
+.env*
+!.env.example
+*.db
+*.db-journal
+*.log
+.DS_Store
